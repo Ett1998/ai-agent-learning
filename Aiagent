@@ -1,0 +1,3 @@
+git clone https://github.com/CeciliaW888/ai-agent-learning.git
+cd ai-agent-learning
+open website/index.html      # macOS/Linux
